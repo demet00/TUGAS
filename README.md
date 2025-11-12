@@ -36,10 +36,10 @@ function MM_swapImage() { //v3.0
         <td width="749" bgcolor="#FF0000"><marquee behavior="scroll" direction="right" scrollamount="7">SELAMAT DATANG DI WEBSITE SAYA</marquee></td>
         <td width="276"><table width="276" border="1" align="right">
           <tr>
-            <td width="56" bgcolor="#666666"><a href="#">UTAMA</a></td>
-            <td width="54" bgcolor="#666666"><a href="Raden2 - Copy.html">PROFIL</a></td>
-            <td width="50" bgcolor="#666666">IMAGE</td>
-            <td width="88" bgcolor="#666666">KONTAK</td>
+            <td width="56" bgcolor="#666666"><a href="Raden2 - Copy.html">UTAMA</a></td>
+            <td width="54" bgcolor="#666666"><a href="utama.html">PROFIL</a></td>
+            <td width="50" bgcolor="#666666"><a href="Raden2 - Copy - Copy (2).html">IMAGE</a></td>
+            <td width="88" bgcolor="#666666"><a href="Raden2 - Copy - Copy (3).html">KONTAK</a></td>
           </tr>
         </table></td>
       </tr>
